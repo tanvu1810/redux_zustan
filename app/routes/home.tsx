@@ -1,6 +1,7 @@
 import type { Route } from "./+types/home";
 import { Welcome } from "../welcome/welcome";
-import { App } from "~/Tiktacktoe/useReducer";
+import { Apps } from "~/usReducer/useReducer";
+import { App } from "~/state_managements/zustands";
 
 export function meta({}: Route.MetaArgs) {
   return [

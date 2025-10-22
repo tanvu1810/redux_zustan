@@ -17,7 +17,7 @@ const reducer = (state: State, action: Action): State => {
   }
 };
 
-export function App() {
+export function Apps() {
   const initialize = { value: 0 };
   const [count, dispatch] = useReducer(reducer, initialize);
   return (
